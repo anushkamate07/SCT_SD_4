@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Scraper 🚀</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>🛒 Product Scraper</h1>
+  <p class="subtitle">Extract product data from e-commerce pages</p>
+
+  <input type="text" id="url" placeholder="Enter product page URL...">
+
+  <button onclick="extractData()">Extract Data</button>
+
+  <div id="loader" class="hidden">Extracting data...</div>
+
+  <table id="table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Rating</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <button id="downloadBtn" onclick="downloadCSV()" class="hidden">
+    Download CSV
+  </button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
